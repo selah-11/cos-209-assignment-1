@@ -1,0 +1,4 @@
+// 7. Ternary Operator
+// Explanation: The ternary operator is a shorthand for if-else.
+const isEven = (n) => n % 2 === 0 ? 'Even' : 'Odd';
+console.log(isEven(6)); // Output: Even

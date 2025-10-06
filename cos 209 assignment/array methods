@@ -1,0 +1,5 @@
+// 4. Array Methods like .map()
+// Explanation: .map() creates a new array by applying a function to each element.
+const numbers = [1, 2, 3];
+const squares = numbers.map(n => n * n);
+console.log(squares); // Output: [1, 4, 9]

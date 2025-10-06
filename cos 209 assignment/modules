@@ -1,0 +1,6 @@
+// 6. Modules
+// Explanation: Modules allow code to be split into reusable files.
+// Example (in separate files):
+// export function greet() { console.log('Hello!'); }
+// import { greet } from './greet.js';
+// greet();

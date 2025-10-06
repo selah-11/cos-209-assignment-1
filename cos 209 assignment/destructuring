@@ -1,0 +1,5 @@
+// 5. Destructuring
+// Explanation: Destructuring extracts values from arrays or objects.
+const person = { name: 'Okiki', age: 17 };
+const { name, age } = person;
+console.log(name, age); // Output: Okiki 17
